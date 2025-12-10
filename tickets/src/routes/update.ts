@@ -5,7 +5,7 @@ import {
   NotFoundError,
   requireAuth,
   NotAuthorizedError,
-} from '@cygnetops/common';
+} from '@alibaba0010/common';
 import { Ticket } from '../models/ticket';
 
 const router = express.Router();

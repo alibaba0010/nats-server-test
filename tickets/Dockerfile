@@ -2,7 +2,8 @@ FROM node:alpine
 
 WORKDIR /app
 COPY package.json .
-RUN npm install --only=prod
+RUN npm install --omit=dev
+# --only=prod
 COPY . .
 
-CMD ["npm", "start"]
+CMD ["npm", "run", "run:tickets"]
